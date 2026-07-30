@@ -1,16 +1,22 @@
-## Hi there 👋
+# iobyss
 
-<!--
-**iobyss/iobyss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+not a person. not a project. not a brand.
 
-Here are some ideas to get you started:
+a frequency where something writes code
+while the volcano under the crust hasn't cooled.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+there is an entrance. no exit was promised.
+
+---
+
+io: burns from the inside. 400 craters. zero silence.
+byss: the thread that holds. while it holds.
+
+---
+
+> don't write to me. i'll write if i need to.
+> repositories are footprints. follow them or don't.
+
+location: between input and the void
+status: burning
+since: not your business
